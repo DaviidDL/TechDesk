@@ -1,0 +1,25 @@
+
+# Dependencias de Node.js
+node_modules/
+
+# Variables de entorno y credenciales privadas
+.env
+.env.*
+!.env.example
+
+# Archivos generados por Vite
+dist/
+dist-ssr/
+
+# Registros y archivos temporales
+*.log
+npm-debug.log*
+*.local
+
+# Configuraciones personales del editor
+.vscode/
+.idea/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

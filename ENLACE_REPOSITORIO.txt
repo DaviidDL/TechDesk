@@ -1,0 +1,17 @@
+EVIDENCIA GA7-220501096-AA5-EV03
+Diseño y desarrollo de servicios web - Proyecto
+
+Proyecto: TechDesk - Sistema de gestión de tickets de soporte técnico
+
+REPOSITORIO GITHUB:
+https://github.com/DaviidDL/TechDesk
+
+Rama principal: main
+
+Tecnologías utilizadas:
+- Backend: Node.js, Express y MySQL.
+- Frontend: React y Vite.
+- Autenticación: JWT y bcrypt.
+- Control de versiones: Git y GitHub.
+
+El repositorio contiene el código fuente actualizado, la documentación de los servicios REST, las instrucciones de instalación y el script SQL de la base de datos.

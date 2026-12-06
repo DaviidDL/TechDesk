@@ -373,10 +373,16 @@ Esta es una implementación académica. Para un uso real en producción convendr
 
 ## 14. Estado del despliegue y limitaciones
 
-Se trabajó anteriormente con una API publicada en Render:
+El código actualizado de TechDesk se encuentra en el repositorio principal:
 
-- API: https://servicio-autenticacion-sena.onrender.com/
-- Repositorio de backend: https://github.com/DaviidDL/servicio-autenticacion-sena
+- Repositorio actual: https://github.com/DaviidDL/TechDesk
+
+Durante una etapa anterior del desarrollo se publicó una API en Render:
+
+- API anterior: https://servicio-autenticacion-sena.onrender.com/
+- Repositorio anterior: https://github.com/DaviidDL/servicio-autenticacion-sena
+
+Estos enlaces anteriores se conservan como referencia de la evolución del proyecto. No constituyen evidencia de que la versión actual completa de TechDesk esté desplegada públicamente.
 
 **Estos enlaces corresponden a una publicación anterior y no constituyen evidencia de que la versión actual completa de TechDesk esté desplegada públicamente.** La integración reciente de React, Node.js y MySQL se ha probado localmente. No se ha verificado un despliegue público completo con frontend y base de datos remota.
 
